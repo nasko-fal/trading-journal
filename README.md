@@ -11,6 +11,12 @@ Otwieraj go w **Chrome** albo **Edge**. W innych przeglądarkach nie działa po�
 
 **Dziennik jest zrobiony z myślą o Windowsie**, bo na nim działa NinjaTrader 8. Na Macu sam dziennik otworzysz w Chrome, ale NinjaTradera i dodatku trzeba używać w Windowsie (np. przez Parallels). Ten wariant nie był testowany.
 
+**[📖 Zobacz, jak działa dziennik: instrukcja ze zrzutami ekranu](instrukcja/README.md)**
+
+**[▶ Demo z przykładowymi danymi](https://nasko-fal.github.io/trading-journal/?demo)**
+
+[![Pulpit dziennika na przykładowych danych](instrukcja/obrazki/01-pulpit.png)](instrukcja/README.md)
+
 ## Instalacja krok po kroku
 
 ### 1. Dodatek do NinjaTradera
@@ -64,7 +70,7 @@ W [Ustawieniach](https://nasko-fal.github.io/trading-journal/#/settings) wpisz s
 - W NinjaTraderze możesz otworzyć okno **New → Zasady przed wejściem**. To ta sama lista zasad, widoczna obok wykresu. Ostrzeże Cię, jeśli wchodzisz w pozycję bez odhaczenia zasad.
 - Jeśli na górze dziennika pojawi się przycisk **Synchronizuj folder**, kliknij go. Przeglądarka czasem prosi o ponowną zgodę na dostęp do folderu.
 
-Opis wszystkich funkcji znajdziesz w zakładce **Pomoc**: https://nasko-fal.github.io/trading-journal/#/help
+Szczegóły wszystkich funkcji są w zakładce **Pomoc**: https://nasko-fal.github.io/trading-journal/#/help
 
 ## Aktualizacje
 
